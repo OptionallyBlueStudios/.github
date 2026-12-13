@@ -9,5 +9,8 @@
 
 We are OptionallyBlueStudios, a small indie game and software development studio based in the UK. We have a medium sized team working on some big projects <!--including our flagship game, [S.C.A.N.](https://scangame.optb.qzz.io)-->.
 
+## Relations
+OptionallyBlueStudios is also part of multiple other projects such as [FragMC](https://github.com/FragMC), [TyeAI](https://github.com/TyeArtifical), [VortexSolve AI](https://github.com/VortexSolve), [RedOptionStudios (Old)](https://github.com/Red-Option-Studios) and [LeakHW](https://github.com/LeakHW).
+
 > [!NOTE]
 > We are NOT hiring- this is a private studio (sorry!)
